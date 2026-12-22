@@ -1,4 +1,4 @@
-from logic.operation import *
+from logic.operation import main_menu
 
 if __name__ == "__main__":
     try:
